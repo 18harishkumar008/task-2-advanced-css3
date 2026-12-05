@@ -1,0 +1,1 @@
+const root=document.documentElement;const saved=localStorage.getItem('portfolio-theme');if(saved)root.dataset.theme=saved;const themeButton=document.querySelector('#theme');if(themeButton){themeButton.addEventListener('click',()=>{const next=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=next;localStorage.setItem('portfolio-theme',next);});}
