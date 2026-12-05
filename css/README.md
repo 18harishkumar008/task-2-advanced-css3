@@ -1,0 +1,1 @@
+The website styles and responsive CSS are embedded in index.html so the project can be previewed immediately without a build step.
